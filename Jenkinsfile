@@ -40,7 +40,7 @@ pipeline {
                 )]) {
                     bat '''
                         @echo off
-                        echo %DOCKER_TOKEN% | docker login -u %DOCKER_USER% --password-stdin
+                        echo %DOCKER_TOKEN%| docker login -u %DOCKER_USER% --password-stdin
                         if errorlevel 1 exit /b 1
                         docker push %IMAGE_NAME%:%IMAGE_TAG%
                         if errorlevel 1 exit /b 1
