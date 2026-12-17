@@ -5,7 +5,7 @@ pipeline {
         maven 'Maven3'
     }
     environment {
-        IMAGE_NAME = 'YOUR_DOCKERHUB_USERNAME/2nd-ia-app'
+       IMAGE_NAME = 'tanishqsvernekar/2nd-ia-app'
         IMAGE_TAG  = 'latest'
     }
     stages {
