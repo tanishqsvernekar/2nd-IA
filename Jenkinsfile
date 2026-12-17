@@ -1,11 +1,11 @@
 pipeline {
     agent any
     tools {
-        jdk 'JDK17'
-        maven 'Maven3'
+        jdk 'jdk25'
+        maven 'maven3'
     }
     environment {
-       IMAGE_NAME = 'tanishqsvernekar/2nd-ia-app'
+        IMAGE_NAME = 'tanishqsvernekar/2nd-ia-app'
         IMAGE_TAG  = 'latest'
     }
     stages {
